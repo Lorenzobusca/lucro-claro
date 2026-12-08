@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T19:44:46.555Z",
+  "atualizado_em": "2026-12-08T00:33:36.317Z",
   "exemplo": false,
   "fonte": "Banco Central do Brasil (séries SGS e boletim Focus)",
   "taxas": {
@@ -22,14 +22,14 @@
       "serie_sgs": 13522
     },
     "ipca_focus_12m": {
-      "valor": 5.4183,
-      "data": "2026-11-27",
+      "valor": 5.5246,
+      "data": "2026-12-04",
       "unidade": "%",
       "fonte": "Focus"
     },
     "tr": {
-      "valor": 0.1688,
-      "data": "2026-12-02",
+      "valor": 0.1098,
+      "data": "2026-12-04",
       "unidade": "% no mês",
       "serie_sgs": 226
     },
