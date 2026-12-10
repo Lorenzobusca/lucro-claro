@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T22:26:46.785Z",
+  "atualizado_em": "2026-12-10T01:32:33.479Z",
   "exemplo": false,
   "fonte": "Banco Central do Brasil (séries SGS e boletim Focus)",
   "taxas": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-09",
+      "data": "2027-01-27",
       "unidade": "% a.a.",
       "serie_sgs": 432
     },
     "cdi": {
       "valor": 13.65,
-      "data": "2026-12-07",
+      "data": "2026-12-08",
       "unidade": "% a.a.",
       "serie_sgs": 4389
     },
@@ -28,8 +28,8 @@
       "fonte": "Focus"
     },
     "tr": {
-      "valor": 0.1689,
-      "data": "2026-12-07",
+      "valor": 0.169,
+      "data": "2026-12-08",
       "unidade": "% no mês",
       "serie_sgs": 226
     },
