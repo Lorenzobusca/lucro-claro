@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:03:32.065Z",
+  "atualizado_em": "2026-12-16T20:19:03.021Z",
   "exemplo": false,
   "fonte": "Banco Central do Brasil (séries SGS e boletim Focus)",
   "taxas": {
@@ -11,7 +11,7 @@
     },
     "cdi": {
       "valor": 13.65,
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "unidade": "% a.a.",
       "serie_sgs": 4389
     },
@@ -29,7 +29,7 @@
     },
     "tr": {
       "valor": 0.169,
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "unidade": "% no mês",
       "serie_sgs": 226
     },
