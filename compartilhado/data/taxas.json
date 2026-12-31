@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T23:10:03.761Z",
+  "atualizado_em": "2026-12-31T18:50:47.109Z",
   "exemplo": false,
   "fonte": "Banco Central do Brasil (séries SGS e boletim Focus)",
   "taxas": {
@@ -28,8 +28,8 @@
       "fonte": "Focus"
     },
     "tr": {
-      "valor": 0.1707,
-      "data": "2026-12-29",
+      "valor": 0.1705,
+      "data": "2026-12-30",
       "unidade": "% no mês",
       "serie_sgs": 226
     },
